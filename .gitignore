@@ -1,0 +1,5 @@
+node_modules/
+ums.db
+.env
+.DS_Store
+*.log
